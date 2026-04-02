@@ -1,0 +1,1 @@
+Multiple logical assignment
